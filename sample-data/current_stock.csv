@@ -1,0 +1,6 @@
+product_id,product_name,current_stock,reorder_point
+P001,Winter Jacket,120,80
+P002,Snow Boots,35,50
+P003,Thermal Gloves,180,60
+P004,Wool Scarf,45,40
+P005,Ski Goggles,8,25
